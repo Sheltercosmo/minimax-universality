@@ -94,6 +94,8 @@ def integrity():
         actual = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
         require(actual == expected, f"Upstream Git blob mismatch: {file}")
     for relative in manifest:
+        if relative.endswith(".pdf"):
+            continue
         text = (ROOT / relative).read_text(encoding="utf-8-sig")
         require(not re.search(r"[\u3400-\u9fff\uf900-\ufaff]", text), f"Language check: {relative}")
         if relative.endswith(".md"):

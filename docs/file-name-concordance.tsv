@@ -6,6 +6,8 @@ THEORY.md	docs/equilibrium-fluctuations-and-ties.md	Mathematical argument, claim
 	docs/file-name-concordance.tsv	Correspondence between the previous release and this repository
 	docs/proof-index.md	Subject index of the first-party proof and verification modules
 	docs/reproducing-the-proofs.md	Toolchain setup, verifier options and provenance
+	paper/equilibrium-fluctuations-and-exact-ties.pdf	Typeset research paper by Haokun Zhou, written in collaboration with Codex
+	paper/equilibrium-fluctuations-and-exact-ties.tex	Standalone LaTeX source for the research paper
 fair433/SpecializeDet.lean	proofs/bernoulli-tie-rates/DeterminantInterpolation.lean	Determinant specialization at transcendental interpolation parameters
 fair433/AuditFour.lean	proofs/bernoulli-tie-rates/DiscreteRateAxiomAudit.lean	Axiom audit for the fair-sign and four-point rate theorems
 fair433/FourProbability.lean	proofs/bernoulli-tie-rates/FourPointMatrixSingularity.lean	Product law and singularity comparison for the interpolated sign matrix

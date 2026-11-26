@@ -1,11 +1,13 @@
 {
   ".gitattributes": "57051007540077ddb2dcb2e6982a0e9030cd2cb5ba9c911daf221f5c0742573a",
   ".gitignore": "ac3af5b7c9843d06a73fbf15cd2d5e7fa4ecf073eb7489bf26dc2149028e63bf",
-  "README.md": "6cbc067802e17416b86f433aca13aab75c0015b12452e45329cc75d187e44474",
+  "README.md": "96fdba8842bc2d4cd094f05904d4a1c7262a310322efb8251b78b9cba69ec078",
   "docs/equilibrium-fluctuations-and-ties.md": "16a32d983f688b6fadc3bfefbf1aa6b15e0e3689da1b29bd464b1df9e7234622",
-  "docs/file-name-concordance.tsv": "82c7abf79e7b82c654130a33e3e1746393f55b5ac898d59eff54e5d6b2d0a272",
+  "docs/file-name-concordance.tsv": "02ea4e90f72a0f9c0d2f516f4d63095b8e297e7bc706459f99d79d05fa2fda14",
   "docs/proof-index.md": "4e93146518e0a54c083a1fb05461e69296c52d2e5ecd556501a168eba0077770",
   "docs/reproducing-the-proofs.md": "bbae04cd338f5509143b5412cc2888bf1bf17de4d39bc2c3cbf326fd323f4e66",
+  "paper/equilibrium-fluctuations-and-exact-ties.pdf": "602e22325dcce40923f29bcb2b51d3793db201b7d52d35dbbd91a8f1711413b6",
+  "paper/equilibrium-fluctuations-and-exact-ties.tex": "79dca741ee3cc11fe0beee7446ffb50cb2362d244bdbaf4c8c1a25f4849a547f",
   "proofs/bernoulli-tie-rates/DeterminantInterpolation.lean": "9af3b48b551517b21a18688148108005b5072b58c07016e374c6dd5620e497c0",
   "proofs/bernoulli-tie-rates/DiscreteRateAxiomAudit.lean": "4c0eed5414df4fa0b6974e47329223d659b264127aa4e985cd6da10f6ecfee47",
   "proofs/bernoulli-tie-rates/FourPointMatrixSingularity.lean": "3f34c02d20a6eece96044ff707ff8fb64e5f5dca84c98cdbf62ee66e546f5ad8",
@@ -505,5 +507,5 @@
   "verification/matrix-games/toolchain-version.log": "ac45440c370c2409c4fda2e1693aa1f1354989a0bcf1563ee3133bb006806400",
   "verification/matrix-games/verification-build.log": "306b973d7f1536308d48b1ffabb437d8713a29ca59dfcd873145d09561b4d860",
   "verification/proof-verification.md": "88c5f85600b317533343bb43fe56fd5c42409c53a81564d9ab20a48d4aafc0b3",
-  "verify.py": "e9591cf01a0b188a8999d7a8060022e785a4041aa16600f8e5337ef36a74db4f"
+  "verify.py": "85753f5bb92379aa7172a0612e0a4aa2a3ea9b71b6a6fa6975792ff0741b3b91"
 }

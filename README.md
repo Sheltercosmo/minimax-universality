@@ -1,5 +1,7 @@
 # Minimax Universality in Random Matrix Games
 
+*Equilibrium Fluctuations and Exact Ties in Random Matrix Games*, by Haokun Zhou. Written in collaboration with Codex. [Read the paper (PDF)](paper/equilibrium-fluctuations-and-exact-ties.pdf) · [LaTeX source](paper/equilibrium-fluctuations-and-exact-ties.tex)
+
 In 1987, Faris and Maier simulated square zero-sum games with Gaussian and uniform payoffs of variance one. The standard deviation of the number of unused actions was about $0.35\sqrt n$, and the standard deviation of the game value was about $1.6/n$. We prove in Lean 4 that the exact constants are $1/\sqrt 8$ and $\pi/2$ for every fixed symmetric payoff law of finite, positive variance, including fair signs. [Faris and Maier, pp. 242–243](https://wpmedia.wolfram.com/uploads/sites/13/2018/02/01-2-1.pdf#page=8) · [Formal theorem](proofs/matrix-games/Extensions/FluctuationsAboutTheSymmetryCenter.lean)
 
 Counting used actions gives the same variance as counting unused ones. A binomial model with $n$ actions and inclusion probability $1/2$ gives variance $n/4$. The actual variance is asymptotic to $n/8$. Faris and Maier’s measured fluctuations already exhibit that distinction. Jonasson later proved the Gaussian mean support size is asymptotic to $n/2$, and Cosson and Massoulié proved the $1/n$ order for the Gaussian value standard deviation. [Jonasson (2004)](https://research.chalmers.se/en/publication/25480) · [Cosson and Massoulié (2026)](https://arxiv.org/abs/2601.07759)
