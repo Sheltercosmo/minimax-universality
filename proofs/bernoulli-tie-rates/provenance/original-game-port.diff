@@ -1,0 +1,247 @@
+--- FairGame419.lean
++++ FairGame.lean
+@@ -1,4 +1,16 @@
+-import Mathlib
++import Mathlib.Algebra.Order.Chebyshev
++import Mathlib.Analysis.Convex.StdSimplex
++import Mathlib.Analysis.LocallyConvex.Separation
++import Mathlib.Analysis.Normed.Module.FiniteDimension
++import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
++import Mathlib.Data.Finset.Sum
++import Mathlib.Data.Nat.Choose.Sum
++import Mathlib.LinearAlgebra.Matrix.Rank
++import Mathlib.MeasureTheory.Integral.Pi
++import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
++import Mathlib.Tactic
++
++set_option backward.isDefEq.respectTransparency false
+ 
+ section
+ 
+@@ -77,7 +89,7 @@
+     continuous_finset_sum _ fun j _ => continuous_const.mul (continuous_apply j)
+   let j₀ := Classical.arbitrary C
+   have hn : (stdSimplex ℝ C).Nonempty := ⟨_, single_mem_stdSimplex ℝ j₀⟩
+-  obtain ⟨q, hq, hmin⟩ := (isCompact_stdSimplex C).exists_isMinOn hn hwc.continuousOn
++  obtain ⟨q, hq, hmin⟩ := (isCompact_stdSimplex ℝ C).exists_isMinOn hn hwc.continuousOn
+   let v := worst q
+   let D : Set (R → ℝ) := Set.univ.pi fun _ => Iio v
+   let T := L '' (stdSimplex ℝ C)
+@@ -504,9 +516,11 @@
+ private theorem codim_le_length (K : Submodule ℝ E) (s : List (Form E)) :
+     Module.finrank ℝ K ≤ s.length + Module.finrank ℝ (restrictSpace K s) := by
+   induction s generalizing K with
+-  | nil => simp [restrictSpace]
++  | nil =>
++    change Module.finrank ℝ K ≤ 0 + Module.finrank ℝ K
++    omega
+   | cons f fs ih =>
+-    simp only [List.length_cons,restrictSpace]
++    change Module.finrank ℝ K ≤ fs.length+1 + Module.finrank ℝ (restrictSpace (K ⊓ LinearMap.ker f.toLinearMap) fs)
+     by_cases h : K ≤ LinearMap.ker f.toLinearMap
+     · rw [inf_eq_left.mpr h]
+       have := ih K
+@@ -536,7 +550,9 @@
+   · rw [if_neg h,one_mul]
+     have d := drop_one K f h
+     congr 1
+-    simp only [nullity,List.length_cons,restrictSpace]
++    change s.length+1+Module.finrank ℝ (restrictSpace (K ⊓ LinearMap.ker f.toLinearMap) s)-Module.finrank ℝ K =
++      s.length+Module.finrank ℝ (restrictSpace (K ⊓ LinearMap.ker f.toLinearMap) s)-
++        Module.finrank ℝ (K ⊓ LinearMap.ker f.toLinearMap : Submodule ℝ E)
+     omega
+ 
+ /-- A finite signed rank sum for all strict sign patterns; the sublist
+@@ -546,9 +562,8 @@
+   classical
+   induction fs generalizing K with
+   | nil =>
+-    have h : ∃ x ∈ K, x ∈ (Set.univ : Set E) := ⟨0,K.zero_mem,Set.mem_univ _⟩
++    have h : ∃ x : E, x ∈ K := ⟨0,K.zero_mem⟩
+     simp [strictCount,cells,hit,choices,nullity,restrictSpace,h]
+-    exact ⟨0,K.zero_mem⟩
+   | cons f fs ih =>
+     rw [deletion_restriction, ih, ih]
+     simp only [choices,List.map_append,List.sum_append,List.map_map,Function.comp_def,
+@@ -593,7 +608,6 @@
+     have hid : ε * b = -v / 2 := by
+       dsimp [ε]
+       field_simp [hb.ne']
+-      ring
+     have hpay : rowPay A (fun j => q j + ε) i = rowPay A q i + (∑ j, A i j) * ε := by
+       simp [rowPay,mul_add,Finset.sum_add_distrib,Finset.sum_mul]
+     rw [hpay]
+@@ -700,7 +714,7 @@
+ noncomputable def rowForms {n k : ℕ} (b : Fin n → Fin k → ℝ) (i : Fin k) : Form (Fin n → ℝ) :=
+   -((LinearMap.proj i).comp (Matrix.mulVecLin (fun i j => b j i))).toContinuousLinearMap
+ 
+-def colForms {n : ℕ} (j : Fin n) : Form (Fin n → ℝ) :=
++noncomputable def colForms {n : ℕ} (j : Fin n) : Form (Fin n → ℝ) :=
+   ContinuousLinearMap.proj j
+ 
+ noncomputable def gameArrangement {n k : ℕ} (b : Fin n → Fin k → ℝ) : List (Form (Fin n → ℝ)) :=
+@@ -752,7 +766,8 @@
+   have hg (j i) : MeasurePreserving (g j i) μ μ := by
+     cases hr : r i <;> cases hc : c j <;>
+       first | simpa [g, hr, hc, signScalar] using hsymm
+-            | simpa [g, hr, hc, signScalar] using MeasurePreserving.id μ
++            | rw [show g j i = id by funext x; simp [g, hr, hc, signScalar, id]]
++              exact MeasurePreserving.id μ
+   exact BandLaw.preserve_coordinates (Measure.pi fun _ : Fin n => μ)
+     (fun j x i => g j i (x i)) (fun j => BandLaw.preserve_coordinates μ (g j) (hg j))
+ 
+@@ -974,7 +989,8 @@
+       1 + (-1 : ℤ) ^ (I.card + J.card) - (-1 : ℤ) ^ (I.card - (selectedMatrix b I J).rank) -
+         (-1 : ℤ) ^ (J.card - (selectedMatrix b I J).rank) := by
+     rw [hid]
+-    by_cases h : oddDefect b I J <;> simp_all [oddDefect]
++    unfold oddDefect
++    split_ifs <;> first | rfl | contradiction
+   simp_rw [step,Finset.sum_sub_distrib,Finset.sum_add_distrib]
+   rw [hcross,add_zero]
+   simp [Fintype.card_fun,Matrix.rank]
+@@ -1177,7 +1193,8 @@
+   have hg (j i) : MeasurePreserving (g j i) μ μ := by
+     cases hr : r i <;> cases hc : c j <;>
+       first | simpa [g, hr, hc, signScalar] using hsymm
+-            | simpa [g, hr, hc, signScalar] using MeasurePreserving.id μ
++            | rw [show g j i = id by funext x; simp [g, hr, hc, signScalar, id]]
++              exact MeasurePreserving.id μ
+   exact BandLaw.preserve_coordinates (Measure.pi fun _ : Fin m => μ)
+     (fun j x i => g j i (x i)) (fun j => BandLaw.preserve_coordinates μ (g j) (hg j))
+ 
+@@ -1279,7 +1296,8 @@
+       1 + (-1 : ℤ) ^ (I.card + J.card) - (-1 : ℤ) ^ (I.card - (selectedMatrix b I J).rank) -
+         (-1 : ℤ) ^ (J.card - (selectedMatrix b I J).rank) := by
+     rw [hid]
+-    by_cases h : oddDefect b I J <;> simp_all [oddDefect]
++    unfold oddDefect
++    split_ifs <;> first | rfl | contradiction
+   simp_rw [step,Finset.sum_sub_distrib,Finset.sum_add_distrib]
+   rw [hcross,add_zero]
+   simp [Fintype.card_fun,Matrix.rank]
+@@ -1339,7 +1357,7 @@
+ 
+ theorem fairSigns_symmetric : MeasurePreserving (fun x : ℝ => -x) fairSigns fairSigns := by
+   refine ⟨measurable_neg,?_⟩
+-  simp [fairSigns,Measure.map_add _ _ measurable_neg,Measure.map_smul,Measure.map_dirac measurable_neg,
++  simp [fairSigns,Measure.map_add _ _ measurable_neg,Measure.map_smul,Measure.map_dirac,
+     add_comm]
+ 
+ end GameUniqueness.SymmetricEndpoint
+@@ -1366,7 +1384,7 @@
+   by_cases hm : x ∈ s
+   · rw [Measure.dirac_apply_of_mem hm]
+     exact le_antisymm prob_le_one (hx ▸ measure_mono (Set.singleton_subset_iff.mpr hm))
+-  · rw [Measure.dirac_apply' _ hs,indicator_of_not_mem hm]
++  · rw [Measure.dirac_apply' _ hs,indicator_of_notMem hm]
+     apply measure_mono_null _ hc
+     intro z hz he
+     have ez : z = x := he
+@@ -1507,7 +1525,14 @@
+ theorem rank_defect_measurable (i j : ℕ) :
+     MeasurableSet {b : RectangularBand.Board i j | Matrix.rank (b : Matrix (Fin j) (Fin i) ℝ) < min i j} := by
+   rcases le_total j i with h|h
+-  · simpa only [min_eq_right h,rank_lt_rows_iff] using dep_meas j i
++  · have he : {b : RectangularBand.Board i j |
++        Matrix.rank (b : Matrix (Fin j) (Fin i) ℝ) < min i j} = dependent j i := by
++      ext b
++      change Matrix.rank (b : Matrix (Fin j) (Fin i) ℝ) < min i j ↔
++        ¬ LinearIndependent ℝ (Matrix.row b)
++      rw [min_eq_right h,rank_lt_rows_iff]
++    rw [he]
++    exact dep_meas j i
+   · have ht : Measurable (fun b : RectangularBand.Board i j => fun (u : Fin i) (v : Fin j) => b v u) := by
+       fun_prop
+     have he : {b : RectangularBand.Board i j | Matrix.rank (b : Matrix (Fin j) (Fin i) ℝ) < min i j} =
+@@ -1595,7 +1620,7 @@
+     rw [Fin.range_cons r A,Submodule.span_insert_eq_span h]
+   · let W := Submodule.span ℝ (range A)
+     have hz : r≠0 := by intro z; exact h (z ▸ W.zero_mem)
+-    have hd : Disjoint W (Submodule.span ℝ {r}) := Submodule.disjoint_span_singleton_of_not_mem h
++    have hd : Disjoint W (Submodule.span ℝ {r}) := Submodule.disjoint_span_singleton_of_notMem h
+     change finrank ℝ (Submodule.span ℝ (range (Fin.cons r A : Fin (m+1) → Fin d → ℝ))) = _
+     rw [Fin.range_cons r A,Submodule.span_insert,sup_comm]
+     have hh := Submodule.finrank_sup_add_finrank_inf_eq W (Submodule.span ℝ {r})
+@@ -1655,7 +1680,7 @@
+       have dim : finrank ℝ W=rnk u := (Matrix.rank_eq_finrank_span_row _).symm
+       rw [Fintype.card_fin,dim] at bd
+       exact bd.trans (by simpa using pow_le_pow_right_of_le_one' ha (show 1≤d-rnk u by have hd := (prop _ hu).1; omega))
+-    · rw [indicator_of_not_mem hu]; exact zero_le _
++    · rw [indicator_of_notMem hu]; exact zero_le
+   change (1-a)*ρ E ≤ (RectangularBand.iid μ d (m+1)) F
+   rw [←H.measure_preimage hmF.nullMeasurableSet,Measure.prod_apply_symm hmB]
+   exact (lintegral_indicator_const hmE _).symm.trans_le (lintegral_mono pt)
+@@ -1688,7 +1713,7 @@
+   rw [rankMass_transpose μ (k+1) k T] at one
+   have evenBd : (1-a)^2*rankMass μ k k E ≤ oddMass μ (k+1) := by
+     rw [pow_two,mul_assoc]
+-    exact (mul_le_mul_left' one _).trans two
++    exact (mul_le_mul_right one _).trans two
+   let O := {r : ℕ | (k-r)%2=1}
+   have sub : TieRates.singular k ⊆ (@rnk k k ⁻¹' O)∪(@rnk k k ⁻¹' E) := by
+     intro A hA
+@@ -1706,9 +1731,9 @@
+       omega
+     change (k-rnk A)%2=1 ∨ rnk A<k ∧ (k-rnk A)%2=0
+     omega
+-  apply le_trans (mul_le_mul_left' ((measure_mono (μ := iidColumns μ k) sub).trans (measure_union_le _ _)) _)
++  apply le_trans (mul_le_mul_right ((measure_mono (μ := iidColumns μ k) sub).trans (measure_union_le _ _)) _)
+   rw [mul_add]
+-  exact add_le_add_left evenBd _
++  exact add_le_add_right evenBd _
+ 
+ /-- Equal-size masks have the true iid square law. Their odd corank contribution
+ alone bounds the probability of a tie in the original game. -/
+@@ -1778,7 +1803,7 @@
+   simp only [ENNReal.toReal_mul,ENNReal.toReal_pow] at r
+   change d * (iidColumns μ k).real (TieRates.singular k) ≤ d*(oddMass μ k).toReal+(oddMass μ (k+1)).toReal at r
+   apply le_of_mul_le_mul_left (a := d) _ dp
+-  exact r.trans_eq (by field_simp; ring)
++  exact r.trans_eq (by field_simp)
+ 
+ end GameUniqueness.ReverseTieRank
+ 
+@@ -1914,7 +1939,6 @@
+   rw [←Finset.sum_mul,←Finset.mul_sum,TieRates.weighted_subset_sum]
+   rw [div_pow,div_pow]
+   field_simp
+-  ring
+ 
+ end GameUniqueness.SharpTieUpper
+ 
+@@ -2096,14 +2120,18 @@
+     have r' := mul_le_mul_of_nonneg_right r.le (pow_nonneg hL.le n)
+     have cancel : ((n:ℝ)^2*(a^n/L^n)*(4*D*a^3))*L^n = 4*D*(n:ℝ)^2*a^(n+2+1) := by
+       rw [pow_add,pow_add]
+-      field_simp [hL.ne']; ring
++      field_simp [hL.ne'] <;> ring
+     rw [cancel] at r'
+     apply le_of_mul_le_mul_left (a:=D*((n:ℝ)+1)^2) _ (by positivity)
+     have hnr : (1:ℝ)≤n := by exact_mod_cast hn
+     have poly : ((n:ℝ)+1)^2 ≤ 4*(n:ℝ)^2 := by nlinarith [sq_nonneg ((n:ℝ)-1)]
+     have rr := mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left poly hD.le) (pow_nonneg hpos.le (n+2+1))
++    have mid : D*(4*(n:ℝ)^2)*a^(n+2+1) ≤ (base μ)^2*L^n := by
++      calc
++        _ = 4*D*(n:ℝ)^2*a^(n+2+1) := by ring
++        _ ≤ _ := r'
+     rw [eqn]
+-    exact (rr.trans ((by convert r' using 1; ring) : _ ≤ (base μ)^2*L^n)).trans (by rwa [←eqn])
++    exact (rr.trans mid).trans (by rwa [←eqn])
+   · exact .of_forall fun n => (le_of_not_gt hpos).trans (Real.rpow_nonneg (nonneg μ n) _)
+ 
+ theorem fair_collision : collision fairSigns=1/2 := by
+@@ -2182,7 +2210,12 @@
+     rw [mul_assoc,square] at le
+     rw [root,one_div,Real.rpow_inv_lt_iff_of_pos (nonneg μ n) ha₀.le (Nat.cast_pos.mpr hn),
+       Real.rpow_natCast]
+-    have t : ties μ n≤4*C*L b^n := by simpa [ties,hn,RectangularBand.iid,iidColumns] using le
++    have same (A : Fin n → Fin n → ℝ) : RectangularBand.boardValue hn hn A = boardValue hn A := by
++      obtain ⟨p,q,hp,hq⟩ := RectangularBand.boardValue_spec hn hn A
++      obtain ⟨p',q',hp',hq'⟩ := boardValue_spec hn A
++      exact saddle_value_unique hp hq hp' hq'
++    simp only [same] at le
++    have t : ties μ n≤4*C*L b^n := by simpa only [ties,dif_pos hn,RectangularBand.iid,iidColumns] using le
+     apply t.trans_lt
+     rw [div_pow] at small
+     have h := (lt_div_iff₀ (by positivity : 0<4*C)).mp small

@@ -1,0 +1,39 @@
+name = "bernoulli_tie_rates"
+version = "0.1.0"
+defaultTargets = ["RademacherTieRate", "FourPointTieAndSingularityRates"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "6f1ef4e5dd604a435bddba4747b13970cd65d2a1"
+
+[[lean_lib]]
+name = "ChallengeDeps"
+srcDir = "upstream"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Submission"
+srcDir = "upstream"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "TieRatesFromMatrixRank"
+
+[[lean_lib]]
+name = "RademacherMatrixSingularity"
+
+[[lean_lib]]
+name = "RademacherTieRate"
+
+[[lean_lib]]
+name = "DeterminantInterpolation"
+
+[[lean_lib]]
+name = "FourPointMatrixSingularity"
+
+[[lean_lib]]
+name = "FourPointTieAndSingularityRates"
+[[lean_lib]]
+name = "FourPointPayoffLaw"

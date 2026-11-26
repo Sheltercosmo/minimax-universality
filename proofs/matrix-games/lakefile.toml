@@ -1,0 +1,119 @@
+name = "matrix_game_universality"
+version = "0.1.0"
+defaultTargets = ["FullTheoryAxiomAudit", "CoreTheoryAxiomAudit"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.19.0"
+git = "https://github.com/leanprover-community/mathlib4.git"
+
+[[lean_lib]]
+name = "MatrixGames"
+
+[[lean_lib]]
+name = "CoreTheoryAxiomAudit"
+
+[[lean_lib]]
+name = "TieAndSingularityRateEquivalence"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "SmallAtomSingularityBound"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "SmallAtomEntropyBounds"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "SmallAtomRateCriterion"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "RandomConstraintLemmas"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "DeterminantSpecialization"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "FullTheoryAxiomAudit"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "RationalAtomicTieRate"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "AlgebraicallyIndependentPayoffs"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "CollisionMassUnderTruncation"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "RandomGameUniversality"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "MarkedPoissonCounts"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "FiniteAlphabetSingularityRates"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "SingularityUnderTruncation"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "LatticeTruncationCardinality"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "FourierBoundsUnderTruncation"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "LatticeFourierInversion"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "FiniteComparatorMeasures"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "LatticeTieAndSingularityRates"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "SignedGeometricPayoffs"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "FluctuationsAboutTheSymmetryCenter"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "SignedGeometricAtomTail"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "LatticeRateExamples"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "RandomConstraintExamples"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "LatticeParseval"
+srcDir = "Extensions"
+
+[[lean_lib]]
+name = "FourierComparisonGap"
+srcDir = "Extensions"

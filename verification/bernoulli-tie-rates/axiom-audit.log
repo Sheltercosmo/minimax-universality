@@ -1,0 +1,8 @@
+Verified 3123 theorem declarations in 146 project and upstream modules. Endpoint axioms: [propext,
+ Classical.choice,
+ Quot.sound].
+GameUniqueness.FairTieBase.fair_tie_root :
+  Filter.Tendsto (GameUniqueness.FairTieBase.root GameUniqueness.SymmetricEndpoint.fairSigns) Filter.atTop
+    (nhds ((3 + 2 * √2) / 8))
+GameUniqueness.FourLaw.tie_root (t : ℝ) (ht : Transcendental ℚ t) :
+  Filter.Tendsto (GameUniqueness.FairTieBase.root (GameUniqueness.FourCell.cell t)) Filter.atTop (nhds (9 / 16))

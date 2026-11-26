@@ -1,0 +1,373 @@
+✔ [1942/1947] Built MatrixGames.ConvexBandCounting
+✔ [2387/2402] Built MatrixGames.SaddleUniquenessGeometry
+✔ [2389/2402] Built MatrixGames.FiniteMatrixMinimax
+✔ [2429/2445] Built MatrixGames.AtomicNonuniquenessWitnesses
+✔ [2805/2815] Built MatrixGames.FiniteGameValueTails
+✔ [2806/2815] Built MatrixGames.FiniteRademacherContraction
+✔ [2809/2815] Built MatrixGames.CentralHyperplaneArrangements
+✔ [2810/2818] Built MatrixGames.FiniteGameEndpointMoments
+✔ [2811/2821] Built MatrixGames.StrictValueFeasibility
+✔ [2930/2946] Built MatrixGames.ConvexHullBandLaw
+✔ [2938/2946] Built MatrixGames.IndependentRowCertificateBounds
+✔ [2983/2990] Built MatrixGames.RectangularConvexHullBands
+✔ [2984/2996] Built MatrixGames.GameValueSignRankIdentity
+✔ [2986/2996] Built MatrixGames.AffineGameValue
+✔ [2987/2996] Built MatrixGames.HalfNormalStrategyNorm
+✔ [2988/2996] Built MatrixGames.BinomialSingularityTransform
+✔ [2989/2996] Built MatrixGames.AtomlessGeneralPosition
+✔ [2990/2996] Built MatrixGames.AtomlessnessOfGameValue
+✔ [2991/2996] Built MatrixGames.BoundedDifferences
+✔ [2992/2997] Built MatrixGames.RectangularCoverFormula
+✔ [2993/2997] Built MatrixGames.ResidualMatrixNormBounds
+✔ [2994/3001] Built MatrixGames.HalfNormalCosineTransform
+✔ [2995/3005] Built MatrixGames.RectangularTieRankFormula
+ℹ [2997/3006] Built DeterminantSpecialization
+info: .\.\.\Extensions\DeterminantSpecialization.lean:156:0: 'GameUniqueness.AlgebraicCuts.cutoff_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:157:0: 'GameUniqueness.AlgebraicCuts.measurable_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:158:0: 'GameUniqueness.AlgebraicCuts.truncate_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:159:0: 'GameUniqueness.AlgebraicCuts.finite_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:160:0: 'GameUniqueness.AlgebraicCuts.singular_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:161:0: 'GameUniqueness.AlgebraicCuts.eventually_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3000/3006] Built MatrixGames.SymmetricEndpointMoments
+✔ [3001/3008] Built MatrixGames.FourierSmallBall
+✔ [3002/3009] Built MatrixGames.WeightedCharacteristicFunctions
+✔ [3003/3009] Built MatrixGames.RowSmallBallTensorization
+✔ [3004/3009] Built MatrixGames.MiddleFrequencyDamping
+✔ [3005/3010] Built MatrixGames.FairLatticeAnticoncentration
+✔ [3006/3010] Built MatrixGames.EuclideanDirectionNets
+✔ [3007/3011] Built MatrixGames.SymmetricLatticeBounds
+✔ [3008/3020] Built MatrixGames.LatticeShellNet
+✔ [3014/3028] Built MatrixGames.GaussianAuxiliaryMargin
+✔ [3016/3031] Built MatrixGames.RareEventValueMomentBounds
+✔ [3021/3031] Built MatrixGames.SublinearGaussianMasks
+✔ [3022/3034] Built MatrixGames.WeakConvergenceOfMoments
+✔ [3023/3039] Built MatrixGames.GaussianValueMomentLimit
+✔ [3024/3039] Built MatrixGames.GaussianAuxiliaryDirections
+✔ [3025/3039] Built MatrixGames.ValueMomentsFromTypicalTails
+✔ [3026/3039] Built MatrixGames.SmoothFiniteMinimax
+✔ [3027/3039] Built MatrixGames.IndependentGaussianReplication
+✔ [3028/3044] Built MatrixGames.AuxiliaryRowLaw
+✔ [3029/3044] Built MatrixGames.GordonMinimaxCurvature
+✔ [3030/3044] Built MatrixGames.AuxiliaryRowEnergy
+✔ [3031/3045] Built MatrixGames.SubgaussianMatrixNorms
+✔ [3032/3045] Built MatrixGames.OptimalVertexBasis
+✔ [3033/3045] Built MatrixGames.MarkedSupportExtensionLaw
+✔ [3034/3045] Built MatrixGames.GordonReplacementStep
+✔ [3035/3048] Built MatrixGames.UniformAuxiliaryRowEnergy
+✔ [3036/3048] Built MatrixGames.DeletionLikelihoodTails
+✔ [3037/3048] Built MatrixGames.MeasurableBasisCandidate
+✔ [3038/3054] Built MatrixGames.GordonComparison
+✔ [3040/3054] Built MatrixGames.AuxiliaryRowEnergyLimit
+✔ [3041/3054] Built MatrixGames.MeasurableSaddleSelectors
+✔ [3042/3054] Built MatrixGames.GordonGaussianInequality
+✔ [3044/3054] Built MatrixGames.HammingBallEntropy
+✔ [3045/3054] Built MatrixGames.SupportMaskLocalization
+✔ [3046/3054] Built MatrixGames.MarkedOptimalSupport
+✔ [3047/3054] Built MatrixGames.GordonMatrixProcesses
+✔ [3048/3054] Built MatrixGames.MarkedSupportPoissonization
+✔ [3049/3054] Built MatrixGames.VertexCertificateProbability
+✔ [3050/3058] Built MatrixGames.HeavyCoordinateAuxiliaryLaw
+✔ [3051/3058] Built MatrixGames.SupportDeletionLikelihood
+✔ [3052/3058] Built MatrixGames.AtomicProjectionBound
+✔ [3053/3058] Built MatrixGames.RectangularRankDefect
+⚠ [3054/3063] Built MatrixGames.LatticeShellProbability
+warning: .\.\.\.\MatrixGames\LatticeShellProbability.lean:98:27: unused variable `hH`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3055/3063] Built MatrixGames.MixedMatrixSingularityBounds
+⚠ [3056/3068] Built MatrixGames.DyadicShellExclusion
+warning: .\.\.\.\MatrixGames\DyadicShellExclusion.lean:33:58: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3057/3068] Built MatrixGames.IndependentBasisTests
+✔ [3058/3068] Built MatrixGames.AtomicAffineCircuits
+✔ [3059/3068] Built MatrixGames.MixedSingularityAndTieDecay
+✔ [3060/3068] Built MatrixGames.WinningSupportLowerBound
+✔ [3061/3075] Built MatrixGames.IndependentConstraintSurplus
+✔ [3062/3077] Built MatrixGames.AtomicRectangleDegrees
+✔ [3063/3077] Built MatrixGames.SupportSizeFromDeletionScores
+✔ [3064/3080] Built MatrixGames.TightConstraintsOnOptimalFaces
+✔ [3065/3080] Built MatrixGames.AtomicDegreeConcentration
+ℹ [3066/3080] Built MatrixGames.RectangularSignTail
+info: .\.\.\.\MatrixGames\RectangularSignTail.lean:70:63: Try this: ring_nf
+✔ [3067/3080] Built MatrixGames.SupportConcentration
+✔ [3068/3083] Built MatrixGames.SignedAtomHitFrequency
+✔ [3069/3083] Built MatrixGames.LargeBindingSetSurplus
+✔ [3070/3083] Built MatrixGames.TightConstraintsUnderSmoothing
+✔ [3071/3083] Built MatrixGames.SmallSupportConstraintSurplus
+✔ [3072/3086] Built MatrixGames.MixedLawExponentialUniqueness
+✔ [3073/3086] Built MatrixGames.OptimalFaceSigns
+✔ [3074/3086] Built MatrixGames.AtomicCircuitSizeBounds
+✔ [3075/3086] Built MatrixGames.AtomicSmallSupportWitness
+✔ [3076/3086] Built MatrixGames.OptimalFaceRestriction
+✔ [3077/3086] Built MatrixGames.SaddleSelectorStability
+✔ [3078/3089] Built MatrixGames.AtomicScreenRecovery
+✔ [3079/3089] Built MatrixGames.NegativeRectangularValue
+✔ [3080/3089] Built MatrixGames.GaussianPerturbationCoupling
+✔ [3081/3089] Built MatrixGames.PositiveSubgameExtensions
+✔ [3082/3091] Built MatrixGames.PoissonizedSupportStrata
+✔ [3083/3091] Built MatrixGames.NegativeSubgameScreening
+✔ [3084/3097] Built MatrixGames.PositiveSubgameMasks
+✔ [3086/3097] Built MatrixGames.PoissonizedCoreNormalization
+✔ [3087/3099] Built MatrixGames.SignedSubgameReduction
+✔ [3090/3099] Built MatrixGames.PoissonizedScoreEnsemble
+✔ [3091/3099] Built MatrixGames.PositiveSubgameScreening
+✔ [3092/3100] Built MatrixGames.LaplacePolynomialApproximation
+✔ [3093/3102] Built MatrixGames.PoissonConditioningLikelihood
+✔ [3095/3120] Built MatrixGames.CharacteristicFunctionsFromLaplace
+✔ [3109/3126] Built MatrixGames.PoissonLikelihoodUntilting
+✔ [3110/3126] Built MatrixGames.IntegratedFourierConvergence
+✔ [3111/3126] Built MatrixGames.LowFrequencyDamping
+✔ [3112/3126] Built MatrixGames.PeriodicTestsForPlaneLaws
+✔ [3113/3127] Built MatrixGames.FixedBoardSupportStrata
+✔ [3114/3127] Built MatrixGames.PoissonizedLaplaceAsymptotics
+✔ [3115/3128] Built MatrixGames.InfinitesimalStrategyCoordinates
+✔ [3116/3128] Built MatrixGames.FejerSmoothing
+✔ [3117/3130] Built MatrixGames.BivariateLaplaceContinuity
+✔ [3118/3130] Built MatrixGames.FixedBoardLaplaceRecovery
+✔ [3119/3130] Built MatrixGames.ProjectionFourierConvergence
+✔ [3120/3130] Built MatrixGames.FejerComparison
+✔ [3121/3130] Built MatrixGames.FixedBoardScoreCLT
+✔ [3122/3130] Built MatrixGames.ProjectionPointConcentration
+✔ [3123/3130] Built MatrixGames.ValueDistributionFromScores
+✔ [3124/3135] Built MatrixGames.TriangularFixedBoardScoreCLT
+✔ [3125/3135] Built MatrixGames.FourierBandScaling
+✔ [3127/3138] Built MatrixGames.MixedLawScoreCLT
+✔ [3129/3142] Built MatrixGames.TranslatedProjectionWindows
+✔ [3133/3142] Built MatrixGames.MixedLawUniquenessAndScores
+✔ [3154/3162] Built MatrixGames.FourierIntervalLocalLimit
+✔ [3156/3180] Built MatrixGames.BinomialMaskWindow
+✔ [3164/3180] Built MatrixGames.ProjectionIntervalAsymptotics
+✔ [3166/3180] Built MatrixGames.OptimalFaceMeasurability
+✔ [3167/3180] Built MatrixGames.CentralProjectionDistribution
+✔ [3168/3181] Built MatrixGames.SpernerProjectionBound
+✔ [3169/3181] Built MatrixGames.AttainedSupportRange
+✔ [3170/3182] Built MatrixGames.FreshActionThresholds
+✔ [3171/3182] Built MatrixGames.DiscreteConstraintSurplus
+✔ [3172/3182] Built MatrixGames.EmpiricalHistogramCouplings
+✔ [3173/3183] Built MatrixGames.MixedLawSupportRange
+✔ [3175/3183] Built MatrixGames.ValueDistributionFromShape
+✔ [3176/3183] Built MatrixGames.ThinnedLittlewoodOfford
+✔ [3178/3185] Built MatrixGames.FairSignConstraintSurplus
+✔ [3179/3185] Built MatrixGames.InitialLatticeBand
+✔ [3180/3185] Built MatrixGames.FairSignSupportWindow
+✔ [3185/3200] Built MatrixGames.SmallSupportRowScreening
+✔ [3187/3200] Built MatrixGames.ModerateThresholdSlopes
+✔ [3188/3204] Built MatrixGames.SymmetricSupportWindow
+✔ [3190/3204] Built MatrixGames.FreshActionScoreTails
+✔ [3192/3205] Built MatrixGames.ValueWeakConvergenceFromShape
+✔ [3195/3205] Built MatrixGames.TypicalValueTailsFromScores
+✔ [3196/3205] Built MatrixGames.JointLimitFromStrategyShape
+✔ [3197/3211] Built MatrixGames.QuantitativeShape
+✔ [3198/3214] Built MatrixGames.EmpiricalQuadraticTransport
+✔ [3199/3214] Built MatrixGames.FluctuationMoments
+✔ [3200/3214] Built MatrixGames.MaskedGaussianEmpiricalCoupling
+✔ [3201/3214] Built MatrixGames.FluctuationConstants
+⚠ [3202/3214] Built MatrixGames.WinningStrategyShape
+warning: .\.\.\.\MatrixGames\WinningStrategyShape.lean:107:36: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3203/3214] Built MatrixGames.MixedLawSupportVariance
+✔ [3204/3215] Built MatrixGames.StandardizedValueMoments
+✔ [3205/3219] Built MatrixGames.BoundedAtomlessPerturbations
+✔ [3207/3219] Built MatrixGames.GameFluctuations
+ℹ [3208/3221] Built MatrixGames.SmoothedValueTailsAndShape
+info: .\.\.\.\MatrixGames\SmoothedValueTailsAndShape.lean:142:2: Try this: ring_nf
+✔ [3210/3221] Built MatrixGames.PerturbedSupportEnvelope
+✔ [3211/3222] Built MatrixGames.JointOptimalSupportSelections
+✔ [3215/3224] Built MatrixGames.FiniteVarianceValueTails
+✔ [3219/3235] Built MatrixGames.ScreenedConstraintSurplus
+✔ [3223/3235] Built MatrixGames.AtomicValueCLT
+✔ [3225/3236] Built MatrixGames.UpwardDualDirectionNet
+✔ [3226/3236] Built MatrixGames.GordonScalarRemoval
+✔ [3228/3236] Built MatrixGames.LightEntryReplacement
+✔ [3229/3240] Built MatrixGames.CoupledSupportValueLimit
+✔ [3231/3240] Built MatrixGames.SubgaussianPayoffBounds
+✔ [3232/3244] Built MatrixGames.ClippedMarginTransfer
+✔ [3233/3246] Built MatrixGames.GaussianColumnConcentration
+✔ [3234/3246] Built MatrixGames.GaussianMinimaxExclusion
+✔ [3235/3255] Built MatrixGames.GaussianRowConcentration
+✔ [3236/3255] Built MatrixGames.MaskedGaussianColumnConcentration
+✔ [3237/3255] Built MatrixGames.ConditionalGordonComparison
+✔ [3238/3255] Built MatrixGames.MaskedMinimaxGain
+✔ [3239/3255] Built MatrixGames.GaussianAuxiliaryGain
+✔ [3240/3255] Built MatrixGames.CoupledClippedRowEnergy
+✔ [3241/3255] Built MatrixGames.PayoffVarianceNormalization
+✔ [3242/3255] Built MatrixGames.HeavyCoordinateAuxiliaryGain
+✔ [3243/3255] Built MatrixGames.FiniteVarianceApproximation
+✔ [3244/3255] Built MatrixGames.GaussianGameFluctuations
+✔ [3245/3262] Built MatrixGames.AuxiliaryEnergyThreshold
+✔ [3246/3262] Built MatrixGames.UniformSubgaussianCalibration
+✔ [3247/3265] Built MatrixGames.MinimaxGridEntropy
+✔ [3248/3265] Built MatrixGames.RowDeletionExclusion
+✔ [3249/3265] Built MatrixGames.HybridDirectionExclusion
+✔ [3250/3265] Built MatrixGames.OptimalCoordinateBound
+✔ [3251/3265] Built MatrixGames.RowOutlierConcentration
+✔ [3252/3266] Built MatrixGames.RowDeletedFeasibleDiameter
+✔ [3253/3268] Built MatrixGames.FiniteVarianceDirectionExclusion
+✔ [3254/3268] Built MatrixGames.SupportHammingBalls
+✔ [3255/3274] Built MatrixGames.DiagonallyScaledCovers
+✔ [3257/3275] Built MatrixGames.AtomicSupportTransfer
+✔ [3258/3275] Built MatrixGames.RowDeletedSupportLabels
+✔ [3259/3283] Built MatrixGames.DilationProfiles
+✔ [3260/3283] Built MatrixGames.ColumnSignRegularization
+✔ [3261/3283] Built MatrixGames.SurplusSupportVariance
+✔ [3262/3286] Built MatrixGames.ZeroValueBasis
+⚠ [3263/3289] Built MatrixGames.RowDeletedVertexCandidates
+warning: .\.\.\.\MatrixGames\RowDeletedVertexCandidates.lean:37:30: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3264/3290] Built MatrixGames.HeavyShellCover
+✔ [3265/3290] Built MatrixGames.FairSignEndpoints
+✔ [3266/3290] Built MatrixGames.SupportLimitsFromVertexBounds
+✔ [3267/3292] Built MatrixGames.ExponentialRootRates
+✔ [3268/3292] Built MatrixGames.ColumnRegularizationProbability
+⚠ [3269/3293] Built MatrixGames.RowDeletedCandidatePools
+warning: .\.\.\.\MatrixGames\RowDeletedCandidatePools.lean:61:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3270/3293] Built MatrixGames.SingularityFromTieDecay
+✔ [3271/3295] Built MatrixGames.OptimalVertexLatticeBounds
+✔ [3272/3295] Built LatticeTruncationCardinality
+✔ [3273/3295] Built MatrixGames.JointLimitsForAllAtomicMasses
+✔ [3274/3295] Built MatrixGames.ObservableNonuniquenessBound
+✔ [3275/3295] Built MatrixGames.RowDeletedPointCertificates
+✔ [3276/3306] Built MatrixGames.UniquenessFromVertexProfiles
+✔ [3277/3310] Built MatrixGames.ValueMomentTailCriterion
+✔ [3278/3310] Built MatrixGames.FiniteGameLaws
+✔ [3279/3311] Built MatrixGames.VanishingTieProbability
+✔ [3280/3311] Built MatrixGames.VarianceNormalizedGameLimits
+✔ [3281/3316] Built MatrixGames.PolynomialTieBounds
+✔ [3282/3318] Built MatrixGames.SupportSelectionVariance
+✔ [3283/3318] Built MatrixGames.FiniteAndAsymptoticGameLaws
+✔ [3284/3320] Built MatrixGames.OptimalSimplexWeightShape
+✔ [3285/3322] Built MatrixGames.CandidatePoolCoverage
+✔ [3286/3322] Built MatrixGames.ExponentialStrategyUniqueness
+✔ [3287/3324] Built MatrixGames.OptimalWeightTransport
+✔ [3288/3324] Built RandomConstraintExamples
+✔ [3290/3328] Built MatrixGames.ExponentialZeroValueDecay
+✔ [3291/3329] Built MatrixGames.WeightedLindeberg
+✔ [3292/3329] Built MatrixGames.SharpValueMomentCounterexample
+✔ [3293/3330] Built MatrixGames.ExtremeSupportGapWitness
+✔ [3294/3332] Built MatrixGames.RectangularTieDecay
+✔ [3295/3332] Built MatrixGames.SparseTriangularCounterexample
+✔ [3296/3332] Built MatrixGames.ZeroRowSupportWidthWitness
+✔ [3297/3333] Built MatrixGames.TightRowDeletionExample
+✔ [3298/3334] Built MatrixGames.SingularityToTieUpperBound
+✔ [3299/3335] Built MatrixGames.SupportDistributionEnvelope
+✔ [3300/3335] Built MatrixGames.LatticeRowTensorization
+✔ [3301/3335] Built MatrixGames.SubgaussianGameFluctuations
+✔ [3302/3336] Built MatrixGames.SymmetricMatrixGameTheorem
+✔ [3303/3337] Built MatrixGames.SingularityToTieLowerBound
+✔ [3304/3338] Built MatrixGames.SupportPerturbationExample
+✔ [3305/3338] Built MatrixGames.TriangularSupportVariance
+⚠ [3306/3338] Built MatrixGames.CenteredMatrixGames
+warning: .\.\.\.\MatrixGames\CenteredMatrixGames.lean:46:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3307/3338] Built MatrixGames.FreshActionAtomsAtOptima
+✔ [3308/3338] Built MatrixGames.CollisionGraph
+✔ [3309/3339] Built CollisionMassUnderTruncation
+✔ [3310/3339] Built MatrixGames.FairSignTieLowerRate
+✔ [3311/3339] Built MatrixGames.LeastEnergyStrategyLaw
+✔ [3312/3339] Built MatrixGames.RectangularSupportLikelihood
+⚠ [3313/3339] Built MatrixGames.HyperplaneCollisionBound
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:82: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:82: 'congr 2' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:94: 'apply Subsingleton.elim' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [3314/3339] Built MatrixGames.DeletionScoreMomentDivergence
+✔ [3315/3341] Built MatrixGames.AtomicNullVectorRectangles
+✔ [3316/3341] Built MatrixGames.InverseBinomialTieTransform
+✔ [3317/3341] Built MatrixGames.MixedSingularityEntropyBounds
+✔ [3318/3342] Built MatrixGames.SparseDependenceProbability
+✔ [3319/3343] Built MatrixGames.RareEntryCoupling
+✔ [3320/3343] Built MatrixGames.RareLayerMixtures
+✔ [3321/3345] Built MatrixGames.MixedLawSingularityAndTieRates
+✔ [3322/3347] Built MatrixGames.ExactTieRootRate
+✔ [3323/3348] Built MatrixGames.GaussianPerturbationSecondMoment
+✔ [3324/3348] Built MatrixGames.GaussianSmoothingDensity
+✔ [3325/3348] Built SmallAtomSingularityBound
+✔ [3326/3348] Built SmallAtomEntropyBounds
+✔ [3327/3348] Built MatrixGames.RareLayerMomentDivergence
+ℹ [3328/3348] Built TieAndSingularityRateEquivalence
+info: .\.\.\Extensions\TieAndSingularityRateEquivalence.lean:97:0: 'GameUniqueness.SharpEquivalence.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\TieAndSingularityRateEquivalence.lean:98:0: 'GameUniqueness.SharpEquivalence.singular_mono_of_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\Extensions\TieAndSingularityRateEquivalence.lean:99:0: 'GameUniqueness.SharpEquivalence.of_dominating_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3329/3348] Built MatrixGames.CoupledValueMomentBounds
+warning: .\.\.\.\MatrixGames\CoupledValueMomentBounds.lean:111:31: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\MatrixGames\CoupledValueMomentBounds.lean:112:16: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [3330/3348] Built MatrixGames.PositiveWeightsAndHullDistance
+✔ [3331/3348] Built MatrixGames.ArbitrarilySlowValueConvergence
+ℹ [3332/3348] Built SmallAtomRateCriterion
+info: .\.\.\Extensions\SmallAtomRateCriterion.lean:58:0: 'GameUniqueness.InformationLaw.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3333/3349] Built SingularityUnderTruncation
+ℹ [3334/3349] Built AlgebraicallyIndependentPayoffs
+info: .\.\.\Extensions\AlgebraicallyIndependentPayoffs.lean:54:0: 'GameUniqueness.AlgebraicLaw.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3335/3349] Built MatrixGames.ArbitrarilySlowMomentConvergence
+ℹ [3336/3349] Built RandomGameUniversality
+info: .\.\.\Extensions\RandomGameUniversality.lean:49:0: 'GameUniqueness.UnifiedResearch.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3337/3356] Built FourierBoundsUnderTruncation
+⚠ [3338/3356] Built MatrixGames.CriticalRectangleNormalization
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:94:34: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:112:77: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:94:34: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:112:77: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [3339/3356] Built FiniteAlphabetSingularityRates
+✔ [3340/3356] Built FluctuationsAboutTheSymmetryCenter
+✔ [3341/3356] Built SignedGeometricPayoffs
+✔ [3342/3356] Built LatticeFourierInversion
+✔ [3343/3356] Built FiniteComparatorMeasures
+✔ [3344/3356] Built MatrixGames.RectangularGaussianTilt
+✔ [3345/3356] Built MatrixGames.WeakConvergenceUnderTilting
+✔ [3346/3356] Built SignedGeometricAtomTail
+✔ [3347/3358] Built LatticeParseval
+✔ [3348/3358] Built LatticeTieAndSingularityRates
+✔ [3349/3362] Built MatrixGames.RectangularGaussianLikelihood
+✔ [3350/3362] Built FourierComparisonGap
+✔ [3351/3362] Built MatrixGames.TriangularDirectionExclusion
+✔ [3352/3362] Built LatticeRateExamples
+✔ [3353/3365] Built MatrixGames.TriangularJointLimitFromShape
+✔ [3354/3368] Built MatrixGames.RectangularSmallerSideLimit
+✔ [3355/3368] Built MatrixGames.CoupledFourierBands
+⚠ [3356/3372] Built MatrixGames.CriticalRectangularFluctuations
+warning: .\.\.\.\MatrixGames\CriticalRectangularFluctuations.lean:31:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\MatrixGames\CriticalRectangularFluctuations.lean:35:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3357/3372] Built MatrixGames.RectangularWinProbabilityBounds
+ℹ [3358/3372] Built RandomConstraintLemmas
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:177:0: 'GameUniqueness.Portable.transform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:178:0: 'GameUniqueness.Portable.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:179:0: 'GameUniqueness.Portable.feasible_pattern_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:180:0: 'GameUniqueness.Portable.deleted_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:181:0: 'GameUniqueness.Portable.IntervalExample.interval_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3360/3374] Built MatrixGames.CoupledProjectionLocalLimits
+✔ [3361/3374] Built MatrixGames.SmoothedRectangularValueLimit
+ℹ [3362/3374] Built MarkedPoissonCounts
+info: .\.\.\Extensions\MarkedPoissonCounts.lean:45:0: 'GameUniqueness.PoissonMarking.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\MarkedPoissonCounts.lean:46:0: 'GameUniqueness.PoissonMarking.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\MarkedPoissonCounts.lean:47:0: 'GameUniqueness.PoissonMarking.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3363/3374] Built RationalAtomicTieRate
+✔ [3364/3374] Built MatrixGames.TriangularUniversality
+✔ [3365/3374] Built MatrixGames.TriangularDistributionIncrements
+✔ [3366/3374] Built MatrixGames.UnperturbedRectangularValueLimit
+✔ [3367/3374] Built MatrixGames.TriangularValueMomentBounds
+✔ [3368/3374] Built MatrixGames.TriangularValueTails
+✔ [3369/3374] Built MatrixGames.TriangularValueMoments
+✔ [3370/3374] Built MatrixGames
+ℹ [3371/3374] Built CoreTheoryAxiomAudit
+info: .\.\.\.\CoreTheoryAxiomAudit.lean:9:0: Verified 3068 theorem declarations (including generated and private lemmas). Axioms: [propext,
+ Quot.sound,
+ Classical.choice].
+ℹ [3373/3374] Built FullTheoryAxiomAudit
+info: .\.\.\Extensions\FullTheoryAxiomAudit.lean:34:0: Verified 3300 theorem declarations (including generated and private lemmas). Axioms: [propext,
+ Quot.sound,
+ Classical.choice].
+Build completed successfully.

@@ -1,0 +1,10 @@
+fair n=1: primal-dual tie = rank-parity expression = 0, singularity = 0
+fair n=2: primal-dual tie = rank-parity expression = 1/8, singularity = 1/2
+fair n=3: primal-dual tie = rank-parity expression = 81/256, singularity = 5/8
+ternary n=2: primal-dual tie = rank-parity expression = 81/128, singularity = 19/32
+Four-point n=2: 48/256 identically singular pencils, 64/256 pairs with both endpoint matrices singular
+Matching pennies: tie with a singleton optimal face for each player; all ones: value 1 and two vertices on each optimal face
+Sign check: rows (0,1),(0,1) give value 0; entrywise negation gives value -1
+Interval cuts: n+1 feasible orientations checked for each n = 0,...,8
+Ordinary truncation: replacing 4 by 0 changes determinant 0 to -4
+Selection on the held-out symbol: a fixed singleton hits 1/8; the singleton chosen after observing the uniform symbol hits 1

@@ -1,0 +1,88 @@
+ℹ [2988/3086] Replayed DeterminantSpecialization
+info: .\.\.\Extensions\DeterminantSpecialization.lean:156:0: 'GameUniqueness.AlgebraicCuts.cutoff_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:157:0: 'GameUniqueness.AlgebraicCuts.measurable_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:158:0: 'GameUniqueness.AlgebraicCuts.truncate_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:159:0: 'GameUniqueness.AlgebraicCuts.finite_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:160:0: 'GameUniqueness.AlgebraicCuts.singular_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\DeterminantSpecialization.lean:161:0: 'GameUniqueness.AlgebraicCuts.eventually_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3052/3086] Replayed MatrixGames.LatticeShellProbability
+warning: .\.\.\.\MatrixGames\LatticeShellProbability.lean:98:27: unused variable `hH`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3053/3086] Replayed MatrixGames.DyadicShellExclusion
+warning: .\.\.\.\MatrixGames\DyadicShellExclusion.lean:33:58: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [3075/3086] Replayed MatrixGames.RectangularSignTail
+info: .\.\.\.\MatrixGames\RectangularSignTail.lean:70:63: Try this: ring_nf
+⚠ [3200/3374] Replayed MatrixGames.WinningStrategyShape
+warning: .\.\.\.\MatrixGames\WinningStrategyShape.lean:107:36: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [3205/3374] Replayed MatrixGames.SmoothedValueTailsAndShape
+info: .\.\.\.\MatrixGames\SmoothedValueTailsAndShape.lean:142:2: Try this: ring_nf
+⚠ [3260/3374] Replayed MatrixGames.RowDeletedVertexCandidates
+warning: .\.\.\.\MatrixGames\RowDeletedVertexCandidates.lean:37:30: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3261/3374] Replayed MatrixGames.RowDeletedCandidatePools
+warning: .\.\.\.\MatrixGames\RowDeletedCandidatePools.lean:61:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [3286/3374] Replayed TieAndSingularityRateEquivalence
+info: .\.\.\Extensions\TieAndSingularityRateEquivalence.lean:97:0: 'GameUniqueness.SharpEquivalence.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\TieAndSingularityRateEquivalence.lean:98:0: 'GameUniqueness.SharpEquivalence.singular_mono_of_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\Extensions\TieAndSingularityRateEquivalence.lean:99:0: 'GameUniqueness.SharpEquivalence.of_dominating_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3288/3374] Replayed AlgebraicallyIndependentPayoffs
+info: .\.\.\Extensions\AlgebraicallyIndependentPayoffs.lean:54:0: 'GameUniqueness.AlgebraicLaw.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3299/3374] Replayed MatrixGames.HyperplaneCollisionBound
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:82: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:94: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:82: 'congr 2' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\MatrixGames\HyperplaneCollisionBound.lean:46:94: 'apply Subsingleton.elim' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [3304/3374] Replayed SmallAtomRateCriterion
+info: .\.\.\Extensions\SmallAtomRateCriterion.lean:58:0: 'GameUniqueness.InformationLaw.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3315/3374] Replayed RandomGameUniversality
+info: .\.\.\Extensions\RandomGameUniversality.lean:49:0: 'GameUniqueness.UnifiedResearch.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3317/3374] Replayed MatrixGames.CenteredMatrixGames
+warning: .\.\.\.\MatrixGames\CenteredMatrixGames.lean:46:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3346/3374] Replayed MatrixGames.CoupledValueMomentBounds
+warning: .\.\.\.\MatrixGames\CoupledValueMomentBounds.lean:111:31: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\MatrixGames\CoupledValueMomentBounds.lean:112:16: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3349/3374] Replayed MatrixGames.CriticalRectangleNormalization
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:94:34: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:112:77: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:94:34: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\MatrixGames\CriticalRectangleNormalization.lean:112:77: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3354/3374] Replayed MatrixGames.CriticalRectangularFluctuations
+warning: .\.\.\.\MatrixGames\CriticalRectangularFluctuations.lean:31:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\MatrixGames\CriticalRectangularFluctuations.lean:35:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [3368/3374] Replayed RandomConstraintLemmas
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:177:0: 'GameUniqueness.Portable.transform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:178:0: 'GameUniqueness.Portable.cancel_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:179:0: 'GameUniqueness.Portable.feasible_pattern_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:180:0: 'GameUniqueness.Portable.deleted_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\RandomConstraintLemmas.lean:181:0: 'GameUniqueness.Portable.IntervalExample.interval_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3369/3374] Replayed MarkedPoissonCounts
+info: .\.\.\Extensions\MarkedPoissonCounts.lean:45:0: 'GameUniqueness.PoissonMarking.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\MarkedPoissonCounts.lean:46:0: 'GameUniqueness.PoissonMarking.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\Extensions\MarkedPoissonCounts.lean:47:0: 'GameUniqueness.PoissonMarking.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3371/3374] Replayed FullTheoryAxiomAudit
+info: .\.\.\Extensions\FullTheoryAxiomAudit.lean:34:0: Verified 3300 theorem declarations (including generated and private lemmas). Axioms: [propext,
+ Quot.sound,
+ Classical.choice].
+ℹ [3373/3374] Replayed CoreTheoryAxiomAudit
+info: .\.\.\.\CoreTheoryAxiomAudit.lean:9:0: Verified 3068 theorem declarations (including generated and private lemmas). Axioms: [propext,
+ Quot.sound,
+ Classical.choice].
+Build completed successfully.
