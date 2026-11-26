@@ -8,15 +8,23 @@ Counting used actions gives the same variance as counting unused ones. A binomia
 
 Draw the entries of an $n\times n$ matrix independently from one law symmetric about $m$, with variance $0<\sigma^2<\infty$. Let $V_n$ be the minimax value. Let $K_R,K_C$ be the support sizes of any measurably chosen optimal row and column strategies on that matrix. For independent standard normals $Z_1,Z_2$,
 
-$$
-\left(\frac{K_R-n/2}{\sqrt{n/8}},\,
-      \frac{K_C-n/2}{\sqrt{n/8}},\,
+```math
+\left(\frac{K_R-n/2}{\sqrt{n/8}},
+      \frac{K_C-n/2}{\sqrt{n/8}},
       \frac{n(V_n-m)}{\sigma}\right)
 \Longrightarrow
 \left(Z_1,Z_1,\frac{\pi}{2}Z_2\right).
-$$
+```
 
-The players share the same limiting support fluctuation. The value fluctuation is independent of it. For either support size $K$, $\operatorname{Var}(K)/n\to1/8$ and $n\,\operatorname{sd}(V_n)/\sigma\to\pi/2$. Every fixed positive absolute moment of the scaled, centered value converges to its Gaussian counterpart. At fixed size $n$, finite entry variance guarantees all absolute moments through order $2n$, inclusive. A single symmetric finite-variance example has infinite value moments at every order above $2n$, for every $n$. [Joint limit](proofs/matrix-games/Extensions/FluctuationsAboutTheSymmetryCenter.lean) · [Moment and variance limits](proofs/matrix-games/Extensions/RandomGameUniversality.lean) · [Sharpness example](proofs/matrix-games/MatrixGames/SharpValueMomentCounterexample.lean)
+The players share the same limiting support fluctuation. The value fluctuation is independent of it. For either support size $K$,
+
+```math
+\frac{\mathrm{Var}(K)}{n}\longrightarrow\frac{1}{8},
+\qquad
+\frac{n\,\mathrm{sd}(V_n)}{\sigma}\longrightarrow\frac{\pi}{2}.
+```
+
+Every fixed positive absolute moment of the scaled, centered value converges to its Gaussian counterpart. At fixed size $n$, finite entry variance guarantees all absolute moments through order $2n$, inclusive. A single symmetric finite-variance example has infinite value moments at every order above $2n$, for every $n$. [Joint limit](proofs/matrix-games/Extensions/FluctuationsAboutTheSymmetryCenter.lean) · [Moment and variance limits](proofs/matrix-games/Extensions/RandomGameUniversality.lean) · [Sharpness example](proofs/matrix-games/MatrixGames/SharpValueMomentCounterexample.lean)
 
 ## What optimal play looks like
 
@@ -28,7 +36,7 @@ The players share the same limiting support fluctuation. The value fluctuation i
 
 Center the entries and retain each row independently with probability $1/2$. Let $D_I$ be the distance in the sup norm from zero to the convex hull of the columns projected onto the retained rows, with distance zero for an empty row set. At every positive rectangular size, the positive part of the centered value has exactly the law of $D_I$ for symmetric i.i.d. payoffs, without moment assumptions. For squares with a fixed symmetric law of positive finite variance, $\Pr(D_I>0)\to1/2$ and the conditional law of $nD_I/\sigma$ given $D_I>0$ tends to $(\pi/2)|Z|$. [Finite hull identity](proofs/matrix-games/MatrixGames/RectangularConvexHullBands.lean) · [Conditional distance law](proofs/matrix-games/MatrixGames/PositiveWeightsAndHullDistance.lean)
 
-A second finite-size identity expresses ties through ranks of random submatrices. Write $T_n=\Pr(V_n=m)$ and let $S_n$ be the singularity probability of the centered square matrix. For independent copies $Y,Y'$ of a centered entry, set $\beta=\max\{\Pr(Y=0),\Pr(Y=Y')\}$ and $L(b)=(1+\sqrt b)^2/4$. For every nondegenerate symmetric law with at least one atom, without moment assumptions,
+A second finite-size identity expresses ties through ranks of random submatrices. Write $T_n=\Pr(V_n=m)$ and let $S_n$ be the singularity probability of the centered square matrix. For independent copies $Y,Y'$ of a centered entry, set $\beta=\max\lbrace\Pr(Y=0),\Pr(Y=Y')\rbrace$ and $L(b)=(1+\sqrt b)^2/4$. For every nondegenerate symmetric law with at least one atom, without moment assumptions,
 
 $$
 T_n^{1/n}\longrightarrow L(\beta)
@@ -41,7 +49,7 @@ Under the same positive-atom hypothesis the upper limits always satisfy $\limsup
 | Payoff law | Proved limit of $T_n^{1/n}$ |
 | --- | --- |
 | [Fair signs](proofs/bernoulli-tie-rates/RademacherTieRate.lean), using the bundled proof of Tikhomirov’s Bernoulli singularity theorem | $(3+2\sqrt2)/8$ |
-| [Uniform on four points](proofs/bernoulli-tie-rates/FourPointTieAndSingularityRates.lean), $\{\pm1,\pm(1-2t)\}$ with $t$ transcendental | $9/16$ |
+| [Uniform on four points](proofs/bernoulli-tie-rates/FourPointTieAndSingularityRates.lean), $\lbrace\pm1,\pm(1-2t)\rbrace$ with $t$ transcendental | $9/16$ |
 | [An explicit bounded rational-valued law with infinitely many atoms](proofs/matrix-games/Extensions/RationalAtomicTieRate.lean) | $(3+2\sqrt2)/8$ |
 
 A [small-atom criterion](proofs/matrix-games/Extensions/SmallAtomRateCriterion.lean) proves the sharp rate for a wider class. The general finite-alphabet and Fourier-lattice applications use explicit hypotheses from Jain–Sah–Sawhney and Bourgain–Vu–Wood, respectively. The sharp rate for arbitrary countably supported symmetric laws remains open in this project. [Claim ledger](docs/equilibrium-fluctuations-and-ties.md)
